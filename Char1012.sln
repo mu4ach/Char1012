@@ -1,0 +1,85 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Char1012", "Char1012\Char1012.csproj", "{F2E36199-32DB-4B16-BAD9-40753F8D74AB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task1StringFormat", "Task1StringFormat\Task1StringFormat.csproj", "{5B1A9E5D-AD81-451D-99DB-C36A8FE9E0EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task2TextAnalysis", "Task2TextAnalysis\Task2TextAnalysis.csproj", "{AA718892-FE64-4470-AB0C-D02560B3335B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task3TelephoneNumberFormatting", "Task3TelephoneNumberFormatting\Task3TelephoneNumberFormatting.csproj", "{A4B07B03-8413-4061-84A5-2182D5889D97}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task4EmailMasking", "Task4EmailMasking\Task4EmailMasking.csproj", "{E34A8C13-46C3-401C-9B0F-965D595FBFDF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task5PalindromeCheck", "Task5PalindromeCheck\Task5PalindromeCheck.csproj", "{EB61B8B2-6835-4E17-B6BD-EE7EE7E8AE73}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task6NumbersListWithStringBuilder", "Task6NumbersListWithStringBuilder\Task6NumbersListWithStringBuilder.csproj", "{96195748-12CB-47A2-800E-A6F561AC3314}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task7MultiplicationTable", "Task7MultiplicationTable\Task7MultiplicationTable.csproj", "{3A2A390E-0D3F-47DB-8C79-8779D67770F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task8ProcessingAListOfFruits", "Task8ProcessingAListOfFruits\Task8ProcessingAListOfFruits.csproj", "{089B5D6F-F367-4125-9EAB-73ECE84450A1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task9CaesarCipher", "Task9CaesarCipher\Task9CaesarCipher.csproj", "{8140C30C-6A80-4147-B393-3FF021C25C45}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task10PasswordGeneraator", "Task10PasswordGeneraator\Task10PasswordGeneraator.csproj", "{B076CFBE-C324-4040-8304-267A60E2BFFB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F2E36199-32DB-4B16-BAD9-40753F8D74AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2E36199-32DB-4B16-BAD9-40753F8D74AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2E36199-32DB-4B16-BAD9-40753F8D74AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2E36199-32DB-4B16-BAD9-40753F8D74AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B1A9E5D-AD81-451D-99DB-C36A8FE9E0EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B1A9E5D-AD81-451D-99DB-C36A8FE9E0EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B1A9E5D-AD81-451D-99DB-C36A8FE9E0EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B1A9E5D-AD81-451D-99DB-C36A8FE9E0EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA718892-FE64-4470-AB0C-D02560B3335B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA718892-FE64-4470-AB0C-D02560B3335B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA718892-FE64-4470-AB0C-D02560B3335B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA718892-FE64-4470-AB0C-D02560B3335B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A4B07B03-8413-4061-84A5-2182D5889D97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A4B07B03-8413-4061-84A5-2182D5889D97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A4B07B03-8413-4061-84A5-2182D5889D97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A4B07B03-8413-4061-84A5-2182D5889D97}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E34A8C13-46C3-401C-9B0F-965D595FBFDF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E34A8C13-46C3-401C-9B0F-965D595FBFDF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E34A8C13-46C3-401C-9B0F-965D595FBFDF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E34A8C13-46C3-401C-9B0F-965D595FBFDF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EB61B8B2-6835-4E17-B6BD-EE7EE7E8AE73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB61B8B2-6835-4E17-B6BD-EE7EE7E8AE73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB61B8B2-6835-4E17-B6BD-EE7EE7E8AE73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB61B8B2-6835-4E17-B6BD-EE7EE7E8AE73}.Release|Any CPU.Build.0 = Release|Any CPU
+		{96195748-12CB-47A2-800E-A6F561AC3314}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96195748-12CB-47A2-800E-A6F561AC3314}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96195748-12CB-47A2-800E-A6F561AC3314}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96195748-12CB-47A2-800E-A6F561AC3314}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A2A390E-0D3F-47DB-8C79-8779D67770F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A2A390E-0D3F-47DB-8C79-8779D67770F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A2A390E-0D3F-47DB-8C79-8779D67770F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A2A390E-0D3F-47DB-8C79-8779D67770F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{089B5D6F-F367-4125-9EAB-73ECE84450A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{089B5D6F-F367-4125-9EAB-73ECE84450A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{089B5D6F-F367-4125-9EAB-73ECE84450A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{089B5D6F-F367-4125-9EAB-73ECE84450A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8140C30C-6A80-4147-B393-3FF021C25C45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8140C30C-6A80-4147-B393-3FF021C25C45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8140C30C-6A80-4147-B393-3FF021C25C45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8140C30C-6A80-4147-B393-3FF021C25C45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B076CFBE-C324-4040-8304-267A60E2BFFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B076CFBE-C324-4040-8304-267A60E2BFFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B076CFBE-C324-4040-8304-267A60E2BFFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B076CFBE-C324-4040-8304-267A60E2BFFB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A0532DC8-2CF6-4962-AA7A-F787E62AC41B}
+	EndGlobalSection
+EndGlobal
